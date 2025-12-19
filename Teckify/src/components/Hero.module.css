@@ -1,0 +1,106 @@
+.hero {
+  background: #fff;
+  text-align: center;
+  position: relative;
+  justify-content: center;
+  width: 100%;
+  margin-top: 120px;
+ 
+
+
+}
+
+.content {
+  margin: 0 auto;
+}
+
+.announcement {
+  display: inline-block;
+  background-color: #f3ecff;
+  border-radius: 40px;
+  font-size: 0.85rem;
+  padding: 13px 15px;
+  border-radius: 9999px;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.announcement span {
+  font-weight: 13px;
+  margin-right: 9px;
+  background-color: #8a2be2;
+  border-radius: 30px;
+  padding: 5px 8px;
+  color: #fff;
+}
+
+.title {
+  font-size: 80px;
+  font-weight: 800;
+  color: #222;
+  margin-bottom: 1rem;
+}
+
+.highlight {
+  color: #8a2be2;
+  font-size: 80px;
+}
+
+.description {
+  font-size: 1.125rem;
+  color: #555;
+  /* line-height: 1.6; */
+  max-width: 700px;
+  margin: 0 auto 2rem;
+    overflow-y: hidden;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.1rem;
+  border-radius: 50px;
+  font-size: 14px;
+  cursor: pointer;
+  
+}
+
+.primary:hover{
+    transform: scale(1.05);
+}
+
+.primary {
+  background-color: #000;
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+}
+.Arrow {
+  margin-left: 3px;
+  width: .1px;
+  height: .3px;
+}
+
+.secondary {
+  background-color: transparent;
+  color: #222;
+  padding: 0.75rem 1.5rem;
+  border: 1px solid #ddd;
+  border-radius: 9999px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+}
+.secondary:hover {
+     transform: scale(1.05);
+
+}

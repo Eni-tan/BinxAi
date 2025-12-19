@@ -1,0 +1,68 @@
+.faq {
+  padding: 5rem 2rem;
+  background-color: #f8f8ff;
+  text-align: center;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 2rem;
+}
+
+.accordion {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.item {
+  border-bottom: 1px solid #ddd;
+  padding: 1rem 0;
+}
+
+.question {
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+}
+
+.answer {
+  padding-top: 0.75rem;
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.active .question {
+  color: #8a2be2;
+}
+.questionsBox {
+  margin-top: 3rem;
+}
+
+.questionsTitle {
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.questionsBtn {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  background-color: #fff;
+  color: #8a2be2;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.questionsBtn:hover {
+  background-color: #f3eaff;
+}

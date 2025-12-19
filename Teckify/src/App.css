@@ -1,0 +1,8 @@
+*{
+  
+  font-family: Instrument Sans, Instrument Sans Fallback, system-ui, arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  font-size: 16px;
+  overflow-x: hidden;
+}
